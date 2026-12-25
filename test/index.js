@@ -2078,3 +2078,11 @@ relativeTests2.forEach(function (relativeTest) {
     assert.equal(actual, expected, 'format(' + relativeTest[1] + ') == ' + expected + '\nactual:' + actual);
   });
 });
+
+test('format escapes every # in search', function () {
+  assert.equal(url.format({ protocol: 'http', host: 'h', search: '?a#b#c' }), 'http://h?a%23b%23c');
+});
+
+test('format keeps every : in auth', function () {
+  assert.equal(url.format({ protocol: 'http', auth: 'a:b:c', host: 'h' }), 'http://a:b:c@h');
+});
