@@ -1,7 +1,7 @@
 {
   "name": "@unabandoned/url",
   "description": "The core `url` packaged standalone for use with Browserify.",
-  "version": "0.11.9",
+  "version": "0.11.10",
   "files": [
     "CHANGELOG.md",
     "url.js"
