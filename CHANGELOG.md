@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.10](https://github.com/unabandoned/node-url/compare/url-v0.11.9...url-v0.11.10) (2026-12-25)
+
+
+### Bug Fixes
+
+* escape every # in search and keep every : in auth ([#43](https://github.com/unabandoned/node-url/issues/43)) ([b041a11](https://github.com/unabandoned/node-url/commit/b041a116daa88f664831c3d2648d9c9e7e2addb8))
+
 ## [0.11.9](https://github.com/unabandoned/node-url/compare/url-v0.11.8...url-v0.11.9) (2026-09-23)
 
 
