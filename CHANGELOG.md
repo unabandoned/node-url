@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.11.11](https://github.com/unabandoned/node-url/compare/url-v0.11.10...url-v0.11.11) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#47](https://github.com/unabandoned/node-url/issues/47)) ([0f0b923](https://github.com/unabandoned/node-url/commit/0f0b923cd46731f4d2ce7d39000fc2838cee0bb4))
+
 ## [0.11.10](https://github.com/unabandoned/node-url/compare/url-v0.11.9...url-v0.11.10) (2026-12-25)
 
 
